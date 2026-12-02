@@ -1,7 +1,7 @@
 {
-  "name": "apetone-backend",
+  "name": "apeetone-backend",
   "version": "1.0.0",
-  "description": "Platform distribusi air galon Apet",
+  "description": "Platform distribusi air galon Apeet",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",

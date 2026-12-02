@@ -70,7 +70,7 @@ function App() {
       <div style={loginStyles.container}>
         <div style={loginStyles.card}>
           <div style={loginStyles.logo}>🚰</div>
-          <h1 style={loginStyles.title}>Agen-Apet-Pandeglang</h1>
+          <h1 style={loginStyles.title}>Agen-Apeet-Pandeglang</h1>
           <p style={loginStyles.subtitle}>Melayani supplier kebutuhan masyarakat dan dapur MBG sekabupaten Pandeglang</p>
           <hr style={loginStyles.divider} />
           <form onSubmit={handleLogin} style={loginStyles.form}>
@@ -109,7 +109,7 @@ function App() {
           <div style={appStyles.logoArea}>
             <span style={appStyles.logoIcon}>🚰</span>
             <div>
-              <h1 style={appStyles.headerTitle}>Agen-Apet-Pandeglang</h1>
+              <h1 style={appStyles.headerTitle}>Agen-Apeet-Pandeglang</h1>
               <p style={appStyles.headerSub}>Melayani supplier kebutuhan masyarakat dan dapur MBG sekabupaten Pandeglang</p>
             </div>
           </div>
@@ -258,7 +258,7 @@ function App() {
 
       {/* FOOTER */}
       <footer style={appStyles.footer}>
-        <p>© 2026 Agen-Apet-Pandeglang | Owner: Agus Suryana | Admin: Deska Wiata Praja S</p>
+        <p>© 2026 Agen-Apeet-Pandeglang | Owner: Agus Suryana | Admin: Deska Wiata Praja S</p>
         <p style={appStyles.footerSub}>Melayani supplier kebutuhan masyarakat dan dapur MBG sekabupaten Pandeglang</p>
       </footer>
     </div>

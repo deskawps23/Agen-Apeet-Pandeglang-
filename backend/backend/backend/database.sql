@@ -1,5 +1,5 @@
-CREATE DATABASE IF NOT EXISTS apetone_db;
-USE apetone_db;
+CREATE DATABASE IF NOT EXISTS apeetone_db;
+USE apeetone_db;
 
 -- Tabel Kecamatan (35 kecamatan Pandeglang)
 CREATE TABLE kecamatan (

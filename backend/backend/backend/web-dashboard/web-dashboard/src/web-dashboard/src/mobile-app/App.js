@@ -26,7 +26,7 @@ function LoginScreen({ navigation }) {
 
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>🚰 ApetOne</Text>
+      <Text style={styles.title}>🚰 ApeetOne</Text>
       <Text style={styles.subtitle}>Platform Air Galon Pandeglang</Text>
       
       <TextInput 

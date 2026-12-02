@@ -43,7 +43,7 @@ function App() {
   if (!isLoggedIn) {
     return (
       <div className="login-container">
-        <h1>🔐 Admin ApetOne</h1>
+        <h1>🔐 Admin ApeetOne</h1>
         <form onSubmit={handleLogin}>
           <input type="text" placeholder="Username" value={username} onChange={(e) => setUsername(e.target.value)} required />
           <input type="password" placeholder="Password" value={password} onChange={(e) => setPassword(e.target.value)} required />
@@ -57,7 +57,7 @@ function App() {
   return (
     <div className="App">
       <header className="header">
-        <h1>🏢 ApetOne - Dashboard Admin</h1>
+        <h1>🏢 ApeetOne - Dashboard Admin</h1>
         <p>Owner: Agus Suryana | Admin: Deska Wiata Praja S</p>
       </header>
 
