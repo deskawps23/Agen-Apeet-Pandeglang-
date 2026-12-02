@@ -1,3 +1,5 @@
 backend/.env
 .agents/
 skills-lock.json
+backend/web-dashboard/node_modules/
+backend/web-dashboard/build/
