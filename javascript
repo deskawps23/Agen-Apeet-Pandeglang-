@@ -17,9 +17,9 @@ function App() {
   // Data dummy untuk tampilan
   const dummyOrders = [
     { id: 1, customer: 'Budi Santoso', kecamatan: 'Majasari', jumlah: 2, total: 34000, status: 'Delivered' },
-    { id: 2, customer: 'Dapur MBG Cigeulis', kecamatan: 'Cigeulis', jumlah: 50, total: 875000, status: 'Processing' },
+    { id: 2, customer: 'Mitra Cigeulis', kecamatan: 'Cigeulis', jumlah: 50, total: 875000, status: 'Processing' },
     { id: 3, customer: 'Ani Rahayu', kecamatan: 'Carita', jumlah: 3, total: 52500, status: 'Pending' },
-    { id: 4, customer: 'Dapur MBG Cimanggu', kecamatan: 'Cimanggu', jumlah: 40, total: 720000, status: 'Delivered' },
+    { id: 4, customer: 'Mitra Cimanggu', kecamatan: 'Cimanggu', jumlah: 40, total: 720000, status: 'Delivered' },
     { id: 5, customer: 'Rudi Hermawan', kecamatan: 'Kadumerak', jumlah: 1, total: 17000, status: 'Delivered' },
   ];
 
@@ -71,7 +71,7 @@ function App() {
         <div style={loginStyles.card}>
           <div style={loginStyles.logo}>🚰</div>
           <h1 style={loginStyles.title}>Agen-Apeet-Pandeglang</h1>
-          <p style={loginStyles.subtitle}>Melayani supplier kebutuhan masyarakat dan dapur MBG sekabupaten Pandeglang</p>
+          <p style={loginStyles.subtitle}>Melayani supplier kebutuhan masyarakat dan kebutuhan suplai rutin dan mitra usaha sekabupaten Pandeglang</p>
           <hr style={loginStyles.divider} />
           <form onSubmit={handleLogin} style={loginStyles.form}>
             <input 
@@ -110,7 +110,7 @@ function App() {
             <span style={appStyles.logoIcon}>🚰</span>
             <div>
               <h1 style={appStyles.headerTitle}>Agen-Apeet-Pandeglang</h1>
-              <p style={appStyles.headerSub}>Melayani supplier kebutuhan masyarakat dan dapur MBG sekabupaten Pandeglang</p>
+              <p style={appStyles.headerSub}>Melayani supplier kebutuhan masyarakat dan kebutuhan suplai rutin dan mitra usaha sekabupaten Pandeglang</p>
             </div>
           </div>
           <div style={appStyles.headerRight}>
@@ -259,7 +259,7 @@ function App() {
       {/* FOOTER */}
       <footer style={appStyles.footer}>
         <p>© 2026 Agen-Apeet-Pandeglang | Owner: Agus Suryana | Admin: Deska Wiata Praja S</p>
-        <p style={appStyles.footerSub}>Melayani supplier kebutuhan masyarakat dan dapur MBG sekabupaten Pandeglang</p>
+        <p style={appStyles.footerSub}>Melayani supplier kebutuhan masyarakat dan kebutuhan suplai rutin dan mitra usaha sekabupaten Pandeglang</p>
       </footer>
     </div>
   );

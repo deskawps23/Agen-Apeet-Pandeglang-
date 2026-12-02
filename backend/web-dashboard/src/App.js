@@ -116,7 +116,7 @@ function App() {
           </thead>
           <tbody>
             <tr><td>1</td><td>Budi</td><td>Majasari</td><td>2</td><td>Rp 34.000</td><td>Delivered ✅</td></tr>
-            <tr><td>2</td><td>Dapur MBG</td><td>Cigeulis</td><td>50</td><td>Rp 875.000</td><td>Processing ⏳</td></tr>
+            <tr><td>2</td><td>kebutuhan suplai rutin dan mitra usaha</td><td>Cigeulis</td><td>50</td><td>Rp 875.000</td><td>Processing ⏳</td></tr>
             <tr><td>3</td><td>Ani</td><td>Carita</td><td>3</td><td>Rp 52.500</td><td>Pending 🕐</td></tr>
           </tbody>
         </table>
