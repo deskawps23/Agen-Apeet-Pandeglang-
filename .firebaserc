@@ -1,5 +1,22 @@
 {
   "projects": {
     "default": "deskawps"
-  }
+  },
+  "targets": {
+    "deskawps": {
+      "hosting": {
+        "agenapeet-site": [
+          "agenapeetid"
+        ]
+      }
+    },
+    "agen-apeet-pandeglang": {
+      "hosting": {
+        "agenapeet-site": [
+          "agenapeetid"
+        ]
+      }
+    }
+  },
+  "etags": {}
 }

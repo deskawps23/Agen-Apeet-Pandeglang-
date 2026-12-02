@@ -1,8 +1,11 @@
 {
-  "firestore": {
-    "database": "(default)",
-    "location": "asia-southeast2",
-    "rules": "firestore.rules",
-    "indexes": "firestore.indexes.json"
+  "hosting": {
+    "target": "agenapeet-site",
+    "public": "backend/web-dashboard/public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
   }
 }
