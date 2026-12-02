@@ -3,23 +3,29 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>ApeetOne — Agen Apeet Pandeglang</title>
+  <title>ApeetOne — Sub Agen Apeet Pandeglang</title>
   <style>
     * { box-sizing: border-box; }
     body { margin: 0; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f8fafc; color: #0f172a; padding: 1.5rem; }
-    .wrap { max-width: 1020px; margin: 0 auto; }
+    .wrap { max-width: 1040px; margin: 0 auto; }
     .card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 1.5rem; margin-bottom: 1rem; }
     .tag { display: inline-block; background: #dcfce7; color: #166534; padding: 0.25rem 0.75rem; border-radius: 999px; font-size: 0.85rem; font-weight: 600; }
-    h1 { margin: 0.75rem 0 0.25rem; font-size: 1.5rem; }
+    h1 { margin: 0.75rem 0 0.25rem; font-size: 1.55rem; }
+    h2.sec { margin: 0 0 0.75rem; font-size: 1.08rem; color: #0f172a; }
     p { margin: 0; color: #475569; line-height: 1.55; }
-    .zones { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 0.75rem; margin-top: 1rem; }
-    .zone-box { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 0.85rem; }
+    .zones { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0.75rem; margin-top: 1rem; }
+    .zone-box { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 0.85rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.5rem; }
     .zone-box strong { display: block; font-size: 0.98rem; margin-bottom: 0.2rem; }
-    .zone-box .kec { display: block; font-size: 0.84rem; color: #334155; margin-bottom: 0.25rem; }
+    .zone-box .kec { display: block; font-size: 0.84rem; color: #334155; margin-bottom: 0.2rem; }
     .zone-box .coord { display: block; font-size: 0.78rem; color: #64748b; }
+    .nav-link { display: inline-block; align-self: flex-start; text-decoration: none; background: #e0f2fe; color: #0369a1; padding: 0.35rem 0.7rem; border-radius: 7px; font-size: 0.8rem; font-weight: 600; }
+    .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0.85rem; }
+    .prod-card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 0.9rem; }
+    .prod-thumb { width: 100%; height: 110px; border-radius: 8px; background: #e2e8f0; display: flex; align-items: center; justify-content: center; overflow: hidden; margin-bottom: 0.65rem; color: #334155; font-size: 0.85rem; font-weight: 600; text-align: center; padding: 0.5rem; }
+    .prod-thumb img { width: 100%; height: 100%; object-fit: cover; }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin-bottom: 1rem; }
-    .item h2 { margin: 0 0 0.3rem; font-size: 0.92rem; color: #64748b; }
-    .item strong { display: block; font-size: 1.1rem; margin-bottom: 0.25rem; }
+    .item h3 { margin: 0 0 0.3rem; font-size: 0.92rem; color: #64748b; }
+    .item strong { display: block; font-size: 1.08rem; margin-bottom: 0.25rem; }
     .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
     a.btn { text-decoration: none; background: #0284c7; color: #ffffff; padding: 0.6rem 1rem; border-radius: 8px; font-size: 0.9rem; font-weight: 600; }
     a.btn.alt { background: #e2e8f0; color: #0f172a; }
@@ -28,35 +34,45 @@
 <body>
   <div id="root" class="wrap">
     <div class="card">
-      <span class="tag">Aktif • 6 Zona Subagen</span>
+      <span class="tag">Sub Agen Apeet • 6 Zona Pandeglang</span>
       <h1>ApeetOne — Agen Apeet Pandeglang</h1>
-      <p>Koordinasi jaringan subagen, distribusi air galon, stok depo, penugasan kurir, dan suplai kebutuhan rutin masyarakat serta mitra di 6 zona wilayah Kabupaten Pandeglang.</p>
+      <p>Pusat koordinasi Sub Agen Apeet, distribusi air galon, kemasan dus & gelas, stok depo, penugasan kurir, dan suplai kebutuhan rutin masyarakat serta mitra di 6 zona wilayah Kabupaten Pandeglang.</p>
       <div class="zones">
-        <div class="zone-box"><strong>Zona 1 — Subagen</strong><span class="kec">Koroncong, Cadasari, Kaduhejo, Karangtanjung, Majasari, Pandeglang</span><span class="coord">Koordinat: -6.3087, 106.1069</span></div>
-        <div class="zone-box"><strong>Zona 2 — Subagen</strong><span class="kec">Banjar, Cimanuk, Cipeucang, Mandalawangi, Mekarjaya</span><span class="coord">Koordinat: -6.3642, 106.0631</span></div>
-        <div class="zone-box"><strong>Zona 3 — Subagen</strong><span class="kec">Angsana, Bojong, Picung, Sindangresmi, Munjul, Cikeusik</span><span class="coord">Koordinat: -6.6631, 105.8475</span></div>
-        <div class="zone-box"><strong>Zona 4 — Subagen</strong><span class="kec">Panimbang, Sobang, Cigeulis, Cimanggu, Cibaliung, Cibitung, Sumur</span><span class="coord">Koordinat: -6.6875, 105.5956</span></div>
-        <div class="zone-box"><strong>Zona 5 — Subagen</strong><span class="kec">Carita, Labuan, Pagelaran, Patia, Sukaresmi</span><span class="coord">Koordinat: -6.3789, 105.8336</span></div>
-        <div class="zone-box"><strong>Zona 6 — Subagen</strong><span class="kec">Cikedal, Cisata, Jiput, Menes, Pulosari, Saketi</span><span class="coord">Koordinat: -6.3822, 105.9250</span></div>
+        <div class="zone-box"><div><strong>Zona 1 — Sub Agen Apeet</strong><span class="kec">Koroncong, Cadasari, Kaduhejo, Karangtanjung, Majasari, Pandeglang</span><span class="coord">Koordinat: -6.3087, 106.1069</span></div><a class="nav-link" href="https://www.google.com/maps/search/?api=1&query=-6.3087,106.1069" target="_blank" rel="noopener">Navigasi Peta</a></div>
+        <div class="zone-box"><div><strong>Zona 2 — Sub Agen Apeet</strong><span class="kec">Banjar, Cimanuk, Cipeucang, Mandalawangi, Mekarjaya</span><span class="coord">Koordinat: -6.3642, 106.0631</span></div><a class="nav-link" href="https://www.google.com/maps/search/?api=1&query=-6.3642,106.0631" target="_blank" rel="noopener">Navigasi Peta</a></div>
+        <div class="zone-box"><div><strong>Zona 3 — Sub Agen Apeet</strong><span class="kec">Angsana, Bojong, Picung, Sindangresmi, Munjul, Cikeusik</span><span class="coord">Koordinat: -6.6631, 105.8475</span></div><a class="nav-link" href="https://www.google.com/maps/search/?api=1&query=-6.6631,105.8475" target="_blank" rel="noopener">Navigasi Peta</a></div>
+        <div class="zone-box"><div><strong>Zona 4 — Sub Agen Apeet</strong><span class="kec">Panimbang, Sobang, Cigeulis, Cimanggu, Cibaliung, Cibitung, Sumur</span><span class="coord">Koordinat: -6.6875, 105.5956</span></div><a class="nav-link" href="https://www.google.com/maps/search/?api=1&query=-6.6875,105.5956" target="_blank" rel="noopener">Navigasi Peta</a></div>
+        <div class="zone-box"><div><strong>Zona 5 — Sub Agen Apeet</strong><span class="kec">Carita, Labuan, Pagelaran, Patia, Sukaresmi</span><span class="coord">Koordinat: -6.3789, 105.8336</span></div><a class="nav-link" href="https://www.google.com/maps/search/?api=1&query=-6.3789,105.8336" target="_blank" rel="noopener">Navigasi Peta</a></div>
+        <div class="zone-box"><div><strong>Zona 6 — Sub Agen Apeet</strong><span class="kec">Cikedal, Cisata, Jiput, Menes, Pulosari, Saketi</span><span class="coord">Koordinat: -6.3822, 105.9250</span></div><a class="nav-link" href="https://www.google.com/maps/search/?api=1&query=-6.3822,105.9250" target="_blank" rel="noopener">Navigasi Peta</a></div>
       </div>
       <div class="actions">
-        <a class="btn" href="https://deskawps23.github.io/Agen-Apeet-Pandeglang-/">Portal GitHub Pages</a>
+        <a class="btn" href="assets/apeet/katalog-apeet.html">Katalog Apeet</a>
+        <a class="btn alt" href="https://deskawps23.github.io/Agen-Apeet-Pandeglang-/">Portal GitHub Pages</a>
         <a class="btn alt" href="https://github.com/deskawps23/Agen-Apeet-Pandeglang-">Repositori GitHub</a>
+      </div>
+    </div>
+    <div class="card">
+      <h2 class="sec">Produk & Kemasan Apeet (Galon, Dus, Gelas)</h2>
+      <div class="products">
+        <div class="prod-card"><div class="prod-thumb"><img src="assets/apeet/galon.jpg" alt="Galon Apeet" onerror="this.remove();this.parentElement.textContent='Galon Apeet (assets/apeet/galon.jpg)'" /></div><strong>Galon Apeet</strong><p>Air minum isi ulang & distribusi rutin pelanggan, deposit, dan subagen zona.</p></div>
+        <div class="prod-card"><div class="prod-thumb"><img src="assets/apeet/dus.jpg" alt="Dus Apeet" onerror="this.remove();this.parentElement.textContent='Dus Apeet (assets/apeet/dus.jpg)'" /></div><strong>Dus Apeet</strong><p>Kemasan dus praktis untuk suplai acara, mitra usaha, dan kebutuhan harian.</p></div>
+        <div class="prod-card"><div class="prod-thumb"><img src="assets/apeet/gelas.jpg" alt="Gelas Apeet" onerror="this.remove();this.parentElement.textContent='Gelas Apeet (assets/apeet/gelas.jpg)'" /></div><strong>Gelas Apeet</strong><p>Kemasan gelas siap saji untuk layanan cepat, rapat, dan distribusi mitra.</p></div>
+        <div class="prod-card"><div class="prod-thumb"><img src="assets/apeet/katalog-lain.jpg" alt="Kemasan & Suplai Apeet" onerror="this.remove();this.parentElement.textContent='Suplai & Kemasan Lain'" /></div><strong>Suplai & Kemasan Lain</strong><p>Koordinasi kebutuhan tambahan per zona subagen di Kabupaten Pandeglang.</p></div>
       </div>
     </div>
     <div class="grid">
       <div class="card item">
-        <h2>Pesanan & Subagen</h2>
+        <h3>Pesanan & Subagen</h3>
         <strong>Alur Order Terukur</strong>
         <p>Penerimaan pesanan pelanggan & mitra, alokasi ke subagen zona, serta pemantauan kupon dan deposit galon.</p>
       </div>
       <div class="card item">
-        <h2>Depo & Stok</h2>
+        <h3>Depo & Stok</h3>
         <strong>Inventaris & Koordinat</strong>
         <p>Pemantauan stok galon di depo, kebutuhan suplai rutin, dan pemetaan lokasi kerja per zona.</p>
       </div>
       <div class="card item">
-        <h2>Kurir & Laporan</h2>
+        <h3>Kurir & Laporan</h3>
         <strong>Penugasan & Rekap Harian</strong>
         <p>Penugasan kurir, pemantauan beban kerja pengiriman, dan laporan harian terintegrasi.</p>
       </div>
