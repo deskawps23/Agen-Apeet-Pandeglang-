@@ -26,7 +26,6 @@ CREATE TABLE customers (
   phone VARCHAR(15) NOT NULL,
   address TEXT,
   kecamatan_id INT,
-  is_mbg BOOLEAN DEFAULT FALSE,
   created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
   FOREIGN KEY (kecamatan_id) REFERENCES kecamatan(id)
 );
