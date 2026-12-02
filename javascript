@@ -351,3 +351,6 @@ const appStyles = {
 };
 
 export default App;
+
+/* APEET_KOORDINAT_6_ZONA */
+const APEET_KOORDINAT_PATH = './apeet-koordinat.json';
