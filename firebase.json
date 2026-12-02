@@ -1,7 +1,7 @@
 {
   "hosting": {
     "target": "agenapeet-site",
-    "public": "backend/web-dashboard/public",
+    "public": "web-admin/dist",
     "ignore": [
       "firebase.json",
       "**/.*",
