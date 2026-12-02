@@ -7,44 +7,109 @@
     {
       "zona": 1,
       "nama": "Zona 1",
-      "kecamatan": ["Koroncong", "Cadasari", "Kaduhejo", "Karangtanjung", "Majasari", "Pandeglang"],
-      "koordinat": { "lat": -6.3087, "lng": 106.1069 },
+      "kecamatan": [
+        "Koroncong",
+        "Cadasari",
+        "Kaduhejo",
+        "Karangtanjung",
+        "Majasari",
+        "Pandeglang"
+      ],
+      "koordinat": {
+        "lat": -6.3087,
+        "lng": 106.1069
+      },
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-6.3087,106.1069"
     },
     {
       "zona": 2,
       "nama": "Zona 2",
-      "kecamatan": ["Banjar", "Cimanuk", "Cipeucang", "Mandalawangi", "Mekarjaya"],
-      "koordinat": { "lat": -6.3642, "lng": 106.0631 },
+      "kecamatan": [
+        "Banjar",
+        "Cimanuk",
+        "Cipeucang",
+        "Mandalawangi",
+        "Mekarjaya"
+      ],
+      "koordinat": {
+        "lat": -6.3642,
+        "lng": 106.0631
+      },
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-6.3642,106.0631"
     },
     {
       "zona": 3,
       "nama": "Zona 3",
-      "kecamatan": ["Angsana", "Bojong", "Picung", "Sindangresmi", "Munjul", "Cikeusik"],
-      "koordinat": { "lat": -6.6631, "lng": 105.8475 },
+      "kecamatan": [
+        "Angsana",
+        "Bojong",
+        "Picung",
+        "Sindangresmi",
+        "Munjul",
+        "Cikeusik"
+      ],
+      "koordinat": {
+        "lat": -6.6631,
+        "lng": 105.8475
+      },
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-6.6631,105.8475"
     },
     {
       "zona": 4,
       "nama": "Zona 4",
-      "kecamatan": ["Panimbang", "Sobang", "Cigeulis", "Cimanggu", "Cibaliung", "Cibitung", "Sumur"],
-      "koordinat": { "lat": -6.6875, "lng": 105.5956 },
+      "kecamatan": [
+        "Panimbang",
+        "Sobang",
+        "Cigeulis",
+        "Cimanggu",
+        "Cibaliung",
+        "Cibitung",
+        "Sumur"
+      ],
+      "koordinat": {
+        "lat": -6.6875,
+        "lng": 105.5956
+      },
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-6.6875,105.5956"
     },
     {
       "zona": 5,
       "nama": "Zona 5",
-      "kecamatan": ["Carita", "Labuan", "Pagelaran", "Patia", "Sukaresmi"],
-      "koordinat": { "lat": -6.3789, "lng": 105.8336 },
+      "kecamatan": [
+        "Carita",
+        "Labuan",
+        "Pagelaran",
+        "Patia",
+        "Sukaresmi"
+      ],
+      "koordinat": {
+        "lat": -6.3789,
+        "lng": 105.8336
+      },
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-6.3789,105.8336"
     },
     {
       "zona": 6,
       "nama": "Zona 6",
-      "kecamatan": ["Cikedal", "Cisata", "Jiput", "Menes", "Pulosari", "Saketi"],
-      "koordinat": { "lat": -6.3822, "lng": 105.9250 },
+      "kecamatan": [
+        "Cikedal",
+        "Cisata",
+        "Jiput",
+        "Menes",
+        "Pulosari",
+        "Saketi"
+      ],
+      "koordinat": {
+        "lat": -6.3822,
+        "lng": 105.925
+      },
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-6.3822,105.9250"
     }
-  ]
+  ],
+  "otoritas_keuangan": {
+    "jabatan": "CFO",
+    "nama": "Agus Suryana",
+    "no_hp": "081285216453",
+    "akses_bagi_hasil": "restricted_cfo_super_admin"
+  }
 }
