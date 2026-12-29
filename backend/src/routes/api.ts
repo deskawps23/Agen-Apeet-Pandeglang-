@@ -1,3 +1,4 @@
+import { registerCustomer, listStockists, registerStockist, updateStockistStock } from '../controllers/customerStockistController';
 import { Router } from 'express';
 import { getNearestDepot, getProductsByDepot } from '../controllers/depotController';
 import {
@@ -35,5 +36,11 @@ router.post('/deposits/topup', idempotencyMiddleware, topUpGallonDeposit);
 
 router.get('/reports/daily', getDailyReport);
 router.get('/reports/daily/export', exportDailyReportCsv);
+
+
+router.post('/customers/register', idempotencyMiddleware, registerCustomer);
+router.get('/stockists', listStockists);
+router.post('/stockists/register', idempotencyMiddleware, registerStockist);
+router.patch('/stockists/:id/stock', updateStockistStock);
 
 export default router;
