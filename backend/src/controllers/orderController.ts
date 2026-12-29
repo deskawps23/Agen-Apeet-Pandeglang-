@@ -1,3 +1,4 @@
+import { sendOrderCreatedToGAS } from '../utils/appsScriptSync';
 import { Request, Response } from 'express';
 import { pool } from '../config/db';
 
@@ -82,6 +83,7 @@ export async function createOrder(req: Request, res: Response): Promise<void> {
       );
     }
     await client.query('COMMIT');
+    void sendOrderCreatedToGAS({ order_id: createdOrder.id, order_number: createdOrder.order_number, user_id, depot_id, address_id, payment_method, subtotal, delivery_fee: deliveryFee, penalty_fee: totalPenaltyFee, total_amount: totalAmount, items: preparedItems });
     res.status(201).json({ success: true, message: 'Pesanan berhasil dibuat.', data: { ...createdOrder, items: preparedItems } });
   } catch (error: any) {
     await client.query('ROLLBACK');
