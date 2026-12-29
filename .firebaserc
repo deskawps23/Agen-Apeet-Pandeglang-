@@ -16,6 +16,13 @@
           "agenapeetid"
         ]
       }
+    },
+    "deskawps-70537": {
+      "hosting": {
+        "agenapeet-site": [
+          "agenapeetid-9b51e"
+        ]
+      }
     }
   },
   "etags": {}
