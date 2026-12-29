@@ -11,7 +11,7 @@ export interface AppsScriptSyncPayload<T = Record<string, unknown>> {
 }
 
 const DEFAULT_APPS_SCRIPT_URL =
-  'https://script.google.com/macros/s/AKfycbziF5IkXW67PZFi2BobqMuUUutNxZFhn0q1MSk2cFGBeN_9QV0vpFLTSc_c8-DJvbGQOg/exec';
+  'https://script.google.com/macros/s/AKfycbyuQm-OHv3II8cHgeIdKq7HNN1rowaUDqcfnSO2nRcU3Ap-E3V0HfBFd79G9v2W2PQL/exec';
 
 function sanitizeData<T>(payload: T): T {
   if (!payload || typeof payload !== 'object') return payload;
