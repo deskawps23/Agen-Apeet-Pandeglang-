@@ -20,6 +20,7 @@ export interface Product {
   shortDesc: string;
   highlights: string[];
   tag?: string;
+  loanNote?: string;
   visual: VisualVariant;
   countsTowardFreeDelivery: boolean;
   imageUrl?: string;
@@ -43,6 +44,9 @@ export interface Testimonial {
   metric: string;
 }
 
+export const GALLON_LOAN_NOTE =
+  "Galon 19 liter dipinjamkan (tidak harus beli / tidak wajib beli galon).";
+
 export const AGENT_CONTACT = {
   brand: "APEET Pandeglang",
   phoneDisplay: "0812-8490-2026",
@@ -58,10 +62,10 @@ export const PRODUCTS: Product[] = [
     name: "Galon APEET 19L (Isi Ulang)",
     category: "galon",
     categoryLabel: "Kemasan Galon",
-    volumeSpec: "19 Liter · Tukar Galon",
+    volumeSpec: "19 Liter · Galon Dipinjamkan",
     unitLabel: "Galon",
-    retailPrice: 18000,
-    wholesalePrice: 15500,
+    retailPrice: 16000,
+    wholesalePrice: 14500,
     wholesaleMinQty: 5,
     shortDesc: "Air mineral APEET segel asli pabrik dengan penukaran galon kosong bersih. Cocok untuk kebutuhan minum harian keluarga dan kantor.",
     highlights: [
@@ -70,6 +74,7 @@ export const PRODUCTS: Product[] = [
       "Gratis antar area Pandeglang minimal 2 galon",
     ],
     tag: "Paling Laris",
+    loanNote: GALLON_LOAN_NOTE,
     visual: "galon-refill",
     countsTowardFreeDelivery: true,
   },
@@ -94,13 +99,13 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "apeet-botol-600",
-    name: "APEET Botol 600 ml (1 Dus)",
+    name: "Botol 600 ml (1 Dus)",
     category: "botol",
     categoryLabel: "Kemasan Botol",
     volumeSpec: "24 Botol × 600 ml",
     unitLabel: "Dus",
-    retailPrice: 42000,
-    wholesalePrice: 37500,
+    retailPrice: 35000,
+    wholesalePrice: 29000,
     wholesaleMinQty: 5,
     shortDesc: "Ukuran botol sedang paling ideal untuk bekal perjalanan, rapat instansi, toko kelontong, dan persediaan kulkas rumah.",
     highlights: [
@@ -114,13 +119,13 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "apeet-botol-330",
-    name: "APEET Botol 330 ml (1 Dus)",
+    name: "Botol 330 ml (1 Dus)",
     category: "botol",
     categoryLabel: "Kemasan Botol",
     volumeSpec: "24 Botol × 330 ml",
     unitLabel: "Dus",
-    retailPrice: 36000,
-    wholesalePrice: 32000,
+    retailPrice: 32000,
+    wholesalePrice: 29000,
     wholesaleMinQty: 5,
     shortDesc: "Kemasan botol mini ringkas untuk jamuan tamu, acara seminar, konsumsi sekolah, dan paket nasi kotak katering.",
     highlights: [
@@ -152,13 +157,13 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "apeet-gelas-240",
-    name: "APEET Gelas 240 ml (1 Dus)",
+    name: "Cup Gelas 200 ml (1 Dus)",
     category: "gelas",
     categoryLabel: "Kemasan Gelas",
-    volumeSpec: "48 Cup × 240 ml",
+    volumeSpec: "48 Cup × 200 ml",
     unitLabel: "Dus",
-    retailPrice: 24000,
-    wholesalePrice: 20500,
+    retailPrice: 17000,
+    wholesalePrice: 15000,
     wholesaleMinQty: 10,
     shortDesc: "Kemasan cup ekonomis isi 48 gelas lengkap dengan sedotan higienis. Pilihan utama hajatan, pengajian, posyandu, dan toko.",
     highlights: [
