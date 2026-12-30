@@ -1,41 +1,45 @@
-import React from 'react';
-import { PRODUCTS, TESTIMONIALS } from '../data/products';
+import React, { useState } from 'react';
+import { TESTIMONIALS } from '../data/products';
 
 const PHILOSOPHY = [
   {
+    id: 'seger',
     number: '01.',
     title: 'Seger',
     subtitle: 'Kesegaran Mineral Alami',
+    image: '/assets/aistudio/IMG-20261202-WA0024_1__fe86e94a.jpg',
+    alt: 'Botol APEET segar berembun',
     description:
       'Diproses melalui sistem filtrasi multi-tahap, sterilisasi UV, dan ozonisasi modern sehingga menghasilkan rasa air yang ringan, jernih, dan menyegarkan di tenggorokan.',
-    imageUrl: PRODUCTS.find((p) => p.id === 'apeet-botol-600')?.imageUrl || '',
-    imageAlt: 'Botol APEET 600ml segar berembun',
   },
   {
+    id: 'cageur',
     number: '02.',
     title: 'Cageur',
     subtitle: 'Menjaga Kebugaran Harian',
+    image: '/assets/aistudio/image_e2f6b157.png',
+    alt: 'Kemasan APEET tersegel higienis',
     description:
       'Setiap kemasan gelas, botol, dan galon APEET melewati uji kualitas laboratorium harian dengan kadar pH seimbang serta segel tutup higienis langsung dari pabrik.',
-    imageUrl: PRODUCTS.find((p) => p.id === 'apeet-galon-refill')?.imageUrl || '',
-    imageAlt: 'Galon APEET 19 liter tersegel higienis',
   },
   {
+    id: 'bageur',
     number: '03.',
     title: 'Bageur',
     subtitle: 'Layanan Ramah & Amanah',
+    image: '/assets/aistudio/Screenshot_20261230-072305_2_8808929d.jpg',
+    alt: 'Kemasan APEET siap antar untuk acara',
     description:
       'Tim pengantar Agen APEET Pandeglang mengutamakan ketepatan waktu, kesopanan saat bongkar muat di rumah atau warung, serta transparansi harga eceran dan grosir.',
-    imageUrl: PRODUCTS.find((p) => p.id === 'apeet-gelas-240')?.imageUrl || '',
-    imageAlt: 'Kemasan gelas APEET 220ml siap antar untuk acara',
   },
 ];
 
 export const BrandStory: React.FC = () => {
+  const [hiddenImages, setHiddenImages] = useState<Record<string, boolean>>({});
+
   return (
     <section id="tentang" className="border-b border-slate-200 bg-slate-50 py-14 lg:py-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        {/* Brand Philosophy Header */}
         <div className="max-w-2xl">
           <p className="text-xs font-medium tracking-wide text-sky-800">
             Nilai Kami di Pandeglang
@@ -52,41 +56,47 @@ export const BrandStory: React.FC = () => {
           </p>
         </div>
 
-        {/* 3-Column Editorial Value Blocks with real product photography */}
         <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-3">
-          {PHILOSOPHY.map((item) => (
-            <div
-              key={item.title}
-              className="group flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white shadow-xs"
-            >
-              <div className="aspect-[16/10] w-full overflow-hidden border-b border-slate-100 bg-slate-100">
-                <img
-                  src={item.imageUrl}
-                  alt={item.imageAlt}
-                  loading="lazy"
-                  referrerPolicy="no-referrer"
-                  className="h-full w-full object-cover object-center transition-transform duration-300 ease-out group-hover:scale-[1.03]"
-                />
-              </div>
-              <div className="flex flex-1 flex-col p-6">
-                <div className="flex items-baseline gap-2.5">
-                  <span className="font-mono text-xs font-semibold tabular-nums text-sky-700">
-                    {item.number}
-                  </span>
-                  <h3 className="font-display text-xl font-bold text-slate-900">
-                    {item.title}
-                  </h3>
+          {PHILOSOPHY.map((item) => {
+            const showImg = item.image && !hiddenImages[item.id];
+            return (
+              <div
+                key={item.title}
+                className="flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white"
+              >
+                {showImg && (
+                  <div className="aspect-[16/10] w-full overflow-hidden border-b border-slate-100 bg-slate-100">
+                    <img
+                      src={item.image}
+                      alt={item.alt}
+                      loading="lazy"
+                      onError={() =>
+                        setHiddenImages((prev) => ({ ...prev, [item.id]: true }))
+                      }
+                      className="h-full w-full object-cover"
+                    />
+                  </div>
+                )}
+
+                <div className="flex flex-1 flex-col p-6">
+                  <div className="flex items-baseline gap-2.5">
+                    <span className="font-mono text-xs font-semibold tabular-nums text-sky-700">
+                      {item.number}
+                    </span>
+                    <h3 className="font-display text-xl font-bold text-slate-900">
+                      {item.title}
+                    </h3>
+                  </div>
+                  <p className="mt-1 text-xs font-medium text-sky-800">{item.subtitle}</p>
+                  <p className="mt-3 text-sm leading-relaxed text-slate-600">
+                    {item.description}
+                  </p>
                 </div>
-                <p className="mt-1 text-xs font-medium text-sky-800">{item.subtitle}</p>
-                <p className="mt-3 text-sm leading-relaxed text-slate-600">
-                  {item.description}
-                </p>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
 
-        {/* Adjacent Customer Proof / Testimonials */}
         <div className="mt-14 border-t border-slate-200 pt-12">
           <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
             <div>
@@ -106,7 +116,7 @@ export const BrandStory: React.FC = () => {
             {TESTIMONIALS.map((item) => (
               <figure
                 key={item.id}
-                className="flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-6 shadow-xs"
+                className="flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-6"
               >
                 <blockquote className="text-sm leading-relaxed text-slate-700">
                   “{item.quote}”
