@@ -25,7 +25,6 @@ export async function sendOrderToSheet(payload: OrderReportPayload): Promise<voi
   const metaEnv = (import.meta as unknown as { env?: Record<string, string> }).env;
   const url = metaEnv?.VITE_APEET_REPORT_WEBHOOK;
   if (!url || url.includes('PASTE_URL_WEB_APP')) return;
-
   const data = {
     orderId: payload.orderId,
     customerName: payload.customerName,
@@ -34,26 +33,14 @@ export async function sendOrderToSheet(payload: OrderReportPayload): Promise<voi
     address: payload.address,
     paymentMethod: payload.paymentMethod,
     notes: payload.notes || '-',
-    totalQty: payload.items.reduce((acc, e) => acc + e.qty, 0),
+    totalQty: payload.items.reduce((acc, e) => acc + e.quantity, 0),
     totalAmount: payload.totalAmount,
-    items: payload.items.map((e) => ({
-      id: e.product.id,
-      name: e.product.name,
-      qty: e.qty,
-      price: e.product.price,
-      subtotal: e.product.price * e.qty,
-    })),
+    items: payload.items.map((e) => {
+      const unitPrice = e.quantity >= e.product.wholesaleMinQty ? e.product.wholesalePrice : e.product.retailPrice;
+      return { id: e.product.id, name: e.product.name, qty: e.quantity, price: unitPrice, subtotal: unitPrice * e.quantity };
+    }),
   };
-
   try {
-    await fetch(url, {
-      method: 'POST',
-      mode: 'no-cors',
-      keepalive: true,
-      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-      body: JSON.stringify(data),
-    });
-  } catch {
-    // Tetap lanjutkan ke WhatsApp bila jaringan lambat
-  }
+    await fetch(url, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(data) });
+  } catch {}
 }
