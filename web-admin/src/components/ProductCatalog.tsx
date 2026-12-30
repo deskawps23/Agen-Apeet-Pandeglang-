@@ -212,9 +212,6 @@ export const ProductCatalog: React.FC<ProductCatalogProps> = ({
                   >
                     <ProductVisual
                       variant={product.visual}
-                      imageUrl={product.imageUrl}
-                      alt={`Foto produk ${product.name} — ${product.volumeSpec}`}
-                      priority={index < 3}
                       className="h-full w-full"
                     />
                   </button>
@@ -345,9 +342,6 @@ export const ProductCatalog: React.FC<ProductCatalogProps> = ({
             <div className="md:col-span-6 bg-slate-100 flex items-center justify-center border-b md:border-b-0 md:border-r border-slate-200">
               <ProductVisual
                 variant={selectedProduct.visual}
-                imageUrl={selectedProduct.imageUrl}
-                alt={`Foto detail ${selectedProduct.name}`}
-                priority
                 className="aspect-[4/3] md:aspect-auto md:h-full w-full"
               />
             </div>
