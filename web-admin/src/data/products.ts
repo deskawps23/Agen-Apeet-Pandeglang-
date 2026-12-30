@@ -73,7 +73,6 @@ export const PRODUCTS: Product[] = [
     ],
     tag: 'Paling Laris',
     visual: 'galon-refill',
-    imageUrl: '/assets/aistudio/image_e2f6b157.png',
     countsTowardFreeDelivery: true,
   },
   {
@@ -94,7 +93,6 @@ export const PRODUCTS: Product[] = [
       'Dapat ditukar isi ulang pada pemesanan berikutnya',
     ],
     visual: 'galon-new',
-    imageUrl: '/assets/aistudio/image_e2f6b157.png',
     countsTowardFreeDelivery: true,
   },
   {
@@ -116,7 +114,6 @@ export const PRODUCTS: Product[] = [
     ],
     tag: 'Stok Warung',
     visual: 'botol-600',
-    imageUrl: '/assets/aistudio/image_e2f6b157.png',
     countsTowardFreeDelivery: true,
   },
   {
@@ -137,7 +134,6 @@ export const PRODUCTS: Product[] = [
       'Pengiriman cepat untuk kebutuhan acara mendadak',
     ],
     visual: 'botol-330',
-    imageUrl: '/assets/aistudio/image_e2f6b157.png',
     countsTowardFreeDelivery: true,
   },
   {
@@ -158,7 +154,6 @@ export const PRODUCTS: Product[] = [
       'Hemat per liter untuk konsumsi harian',
     ],
     visual: 'botol-1500',
-    imageUrl: '/assets/aistudio/image_e2f6b157.png',
     countsTowardFreeDelivery: true,
   },
   {
@@ -180,7 +175,6 @@ export const PRODUCTS: Product[] = [
     ],
     tag: 'Favorit Acara',
     visual: 'gelas-240',
-    imageUrl: '/assets/aistudio/image_e2f6b157.png',
     countsTowardFreeDelivery: true,
   },
 ];
@@ -204,7 +198,6 @@ export const SIQAYA_PRODUCT: Product = {
   ],
   tag: 'Tersedia',
   visual: 'botol-600',
-  imageUrl: '/assets/aistudio/image_e2f6b157.png',
   countsTowardFreeDelivery: true,
 };
 
