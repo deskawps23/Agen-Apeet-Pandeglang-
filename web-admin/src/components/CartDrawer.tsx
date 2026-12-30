@@ -59,6 +59,10 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
       ? 2
       : activeZone.id === 'karangtanjung-kaduhejo'
       ? 3
+      : activeZone.id === 'cadasari-koroncong'
+      ? 4
+      : activeZone.id === 'labuan-menes'
+      ? 10
       : 5;
 
   const unitsNeededForFree = Math.max(0, freeShippingThreshold - totalUnits);
