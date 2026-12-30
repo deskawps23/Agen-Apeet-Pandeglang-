@@ -73,7 +73,7 @@ export const PRODUCTS: Product[] = [
     ],
     tag: 'Paling Laris',
     visual: 'galon-refill',
-    imageUrl: '/assets/aistudio/IMG-20261202-WA0024_1__fe86e94a.jpg',
+    imageUrl: '/assets/aistudio/image_e2f6b157.png',
     countsTowardFreeDelivery: true,
   },
   {
@@ -116,7 +116,7 @@ export const PRODUCTS: Product[] = [
     ],
     tag: 'Stok Warung',
     visual: 'botol-600',
-    imageUrl: '/assets/aistudio/IMG-20261202-WA0024_1__fe86e94a.jpg',
+    imageUrl: '/assets/aistudio/image_e2f6b157.png',
     countsTowardFreeDelivery: true,
   },
   {
@@ -137,7 +137,7 @@ export const PRODUCTS: Product[] = [
       'Pengiriman cepat untuk kebutuhan acara mendadak',
     ],
     visual: 'botol-330',
-    imageUrl: '/assets/aistudio/IMG-20261202-WA0024_1__fe86e94a.jpg',
+    imageUrl: '/assets/aistudio/image_e2f6b157.png',
     countsTowardFreeDelivery: true,
   },
   {
@@ -204,7 +204,7 @@ export const SIQAYA_PRODUCT: Product = {
   ],
   tag: 'Tersedia',
   visual: 'botol-600',
-  imageUrl: '/assets/aistudio/IMG-20261202-WA0024_1__fe86e94a.jpg',
+  imageUrl: '/assets/aistudio/image_e2f6b157.png',
   countsTowardFreeDelivery: true,
 };
 
