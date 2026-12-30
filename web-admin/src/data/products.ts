@@ -22,7 +22,7 @@ export interface Product {
   highlights: string[];
   tag?: string;
   visual: VisualVariant;
-  imageUrl: string;
+  imageUrl?: string;
   countsTowardFreeDelivery: boolean;
 }
 
