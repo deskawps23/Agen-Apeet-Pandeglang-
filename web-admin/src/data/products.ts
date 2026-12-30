@@ -218,6 +218,38 @@ export const DELIVERY_ZONES: DeliveryZone[] = [
     baseFee: 15000,
     coverageDetail: "Pengiriman armada box terjadwal pukul 09.00 & 14.30 WIB untuk warung dan agen.",
   },
+  {
+    id: "picung-bojong-mekarjaya",
+    name: "Picung, Bojong & Mekarjaya",
+    etaMinutes: "45 – 75 menit",
+    baseFee: 10000,
+    minFreeOrder: "Gratis ongkir min. 5 galon atau 5 dus",
+    coverageDetail: "Picung, Bojong, Mekarjaya, Kadupandak, Citumenggung, Manggungjaya.",
+  },
+  {
+    id: "jiput-cikedal-pagelaran",
+    name: "Jiput, Cikedal & Pagelaran",
+    etaMinutes: "Jadwal rute harian",
+    baseFee: 12000,
+    minFreeOrder: "Gratis ongkir min. 6 galon atau 8 dus",
+    coverageDetail: "Jiput, Cikedal, Pagelaran, Sukacai, Babakanlor, Tegal.",
+  },
+  {
+    id: "panimbang-sobang-munjul",
+    name: "Panimbang, Sobang & Munjul",
+    etaMinutes: "Rute terjadwal pagi/siang",
+    baseFee: 15000,
+    minFreeOrder: "Gratis ongkir min. 10 dus / grosir",
+    coverageDetail: "Panimbang, Sobang, Munjul, Panimbangjaya, Pasanggrahan.",
+  },
+  {
+    id: "pandeglang-selatan-barat-lainnya",
+    name: "Kecamatan Lainnya (Angsana, Sindangresmi, Cigeulis, Cibaliung, Cimanggu, Cibitung, Cikeusik & Sumur)",
+    etaMinutes: "Konfirmasi jadwal rute",
+    baseFee: 20000,
+    minFreeOrder: "Gratis ongkir min. 15 dus / pesanan khusus",
+    coverageDetail: "Angsana, Sindangresmi, Cigeulis, Cisata, Patia, Sukaresmi, Pulosari, Cipeucang, Cibaliung, Cimanggu, Cibitung, Cikeusik, Sumur.",
+  },
 ];
 
 export const TESTIMONIALS: Testimonial[] = [
