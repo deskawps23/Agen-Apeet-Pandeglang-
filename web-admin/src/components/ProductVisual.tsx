@@ -11,11 +11,11 @@ interface ProductVisualProps {
 
 const VARIANT_CONFIG: Record<VisualVariant, { src: string; label: string; sub: string }> = {
   "galon-refill": { src: "/assets/aistudio/IMG-20261202-WA0024_1__fe86e94a.jpg", label: "APEET 19L Isi Ulang", sub: "Galon dipinjamkan · Rp 16.000" },
-  "galon-new": { src: "/assets/aistudio/IMG-20261202-WA0024_1__fe86e94a.jpg", label: "APEET 19L Perdana", sub: "Paket perdana + isi" },
+  "galon-new": { src: "/assets/aistudio/image_e2f6b157.png", label: "APEET 19L Perdana", sub: "Paket perdana + isi" },
   "botol-600": { src: "/assets/aistudio/IMG-20261202-WA0024_1__fe86e94a.jpg", label: "APEET Botol 600 ml", sub: "Rp 35.000 / dus" },
   "botol-330": { src: "/assets/aistudio/IMG-20261202-WA0024_1__fe86e94a.jpg", label: "APEET Botol 330 ml", sub: "Rp 32.000 / dus" },
-  "botol-1500": { src: "/assets/aistudio/IMG-20261202-WA0024_1__fe86e94a.jpg", label: "APEET Botol 1500 ml", sub: "Kemasan botol besar" },
-  "gelas-240": { src: "/assets/aistudio/IMG-20261202-WA0024_1__fe86e94a.jpg", label: "APEET Cup Gelas 200 ml", sub: "Rp 17.000 / dus" },
+  "botol-1500": { src: "/assets/aistudio/image_e2f6b157.png", label: "APEET Botol 1500 ml", sub: "Kemasan botol besar" },
+  "gelas-240": { src: "/assets/aistudio/image_e2f6b157.png", label: "APEET Cup Gelas 200 ml", sub: "Rp 17.000 / dus" },
 };
 
 export const ProductVisual: React.FC<ProductVisualProps> = ({ variant, imageUrl, alt, priority = false, className = "" }) => {
