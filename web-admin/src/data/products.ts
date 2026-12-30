@@ -73,7 +73,7 @@ export const PRODUCTS: Product[] = [
     ],
     tag: 'Paling Laris',
     visual: 'galon-refill',
-    imageUrl: '/src/assets/images/product_galon_refill_1798589856597.jpg',
+    imageUrl: '/assets/aistudio/IMG-20261202-WA0024_1__fe86e94a.jpg',
     countsTowardFreeDelivery: true,
   },
   {
@@ -94,7 +94,7 @@ export const PRODUCTS: Product[] = [
       'Dapat ditukar isi ulang pada pemesanan berikutnya',
     ],
     visual: 'galon-new',
-    imageUrl: '/src/assets/images/product_galon_perdana_1798589857751.jpg',
+    imageUrl: '/assets/aistudio/image_e2f6b157.png',
     countsTowardFreeDelivery: true,
   },
   {
@@ -116,7 +116,7 @@ export const PRODUCTS: Product[] = [
     ],
     tag: 'Stok Warung',
     visual: 'botol-600',
-    imageUrl: '/src/assets/images/product_botol_600_1798589858526.jpg',
+    imageUrl: '/assets/aistudio/IMG-20261202-WA0024_1__fe86e94a.jpg',
     countsTowardFreeDelivery: true,
   },
   {
@@ -137,7 +137,7 @@ export const PRODUCTS: Product[] = [
       'Pengiriman cepat untuk kebutuhan acara mendadak',
     ],
     visual: 'botol-330',
-    imageUrl: '/src/assets/images/product_botol_330_1798589859216.jpg',
+    imageUrl: '/assets/aistudio/IMG-20261202-WA0024_1__fe86e94a.jpg',
     countsTowardFreeDelivery: true,
   },
   {
@@ -158,7 +158,7 @@ export const PRODUCTS: Product[] = [
       'Hemat per liter untuk konsumsi harian',
     ],
     visual: 'botol-1500',
-    imageUrl: '/src/assets/images/product_botol_1500_1798589859871.jpg',
+    imageUrl: '/assets/aistudio/image_e2f6b157.png',
     countsTowardFreeDelivery: true,
   },
   {
@@ -180,7 +180,7 @@ export const PRODUCTS: Product[] = [
     ],
     tag: 'Favorit Acara',
     visual: 'gelas-240',
-    imageUrl: '/src/assets/images/product_gelas_240_1798589859047.jpg',
+    imageUrl: '/assets/aistudio/image_e2f6b157.png',
     countsTowardFreeDelivery: true,
   },
 ];
