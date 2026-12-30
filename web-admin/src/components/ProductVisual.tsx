@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 
 export type VisualVariant =
   | "galon-refill"
@@ -13,30 +13,28 @@ interface ProductVisualProps {
   className?: string;
 }
 
-const VARIANT_META: Record<VisualVariant, { label: string; sub: string; badge: string }> = {
-  "galon-refill": { label: "APEET 19L", sub: "Galon Dipinjamkan · Isi Ulang", badge: "19L" },
-  "galon-new": { label: "APEET 19L", sub: "Paket Perdana + Galon Baru", badge: "19L+GALON" },
-  "bottle-600": { label: "APEET 600 ML", sub: "1 Dus · 24 Botol", badge: "24×600ML" },
-  "bottle-330": { label: "APEET 330 ML", sub: "1 Dus · 24 Botol", badge: "24×330ML" },
-  "bottle-1500": { label: "APEET 1500 ML", sub: "1 Dus · 12 Botol", badge: "12×1500ML" },
-  "cup-240": { label: "APEET GELAS", sub: "1 Dus · 48 Cup", badge: "48 CUP" },
+const VARIANT_CONFIG: Record<VisualVariant, { src: string; label: string; sub: string }> = {
+  "galon-refill": { src: "/assets/aistudio/IMG-20261202-WA0024_1__fe86e94a.jpg", label: "APEET 19L Isi Ulang", sub: "Galon dipinjamkan · Rp 16.000" },
+  "galon-new": { src: "/assets/aistudio/IMG-20261202-WA0024_1__fe86e94a.jpg", label: "APEET 19L Perdana", sub: "Paket perdana + isi" },
+  "bottle-600": { src: "/assets/aistudio/IMG-20261202-WA0024_1__fe86e94a.jpg", label: "APEET Botol 600 ml", sub: "Rp 35.000 / dus" },
+  "bottle-330": { src: "/assets/aistudio/IMG-20261202-WA0024_1__fe86e94a.jpg", label: "APEET Botol 330 ml", sub: "Rp 32.000 / dus" },
+  "bottle-1500": { src: "/assets/aistudio/IMG-20261202-WA0024_1__fe86e94a.jpg", label: "APEET Botol 1500 ml", sub: "Kemasan botol besar" },
+  "cup-240": { src: "/assets/aistudio/IMG-20261202-WA0024_1__fe86e94a.jpg", label: "APEET Cup Gelas 200 ml", sub: "Rp 17.000 / dus" },
 };
 
 export const ProductVisual: React.FC<ProductVisualProps> = ({ variant, className = "" }) => {
-  const meta = VARIANT_META[variant] || VARIANT_META["galon-refill"];
+  const [imgError, setImgError] = useState(false);
+  const cfg = VARIANT_CONFIG[variant] || VARIANT_CONFIG["galon-refill"];
   return (
-    <div className={`relative flex flex-col items-center justify-center overflow-hidden bg-gradient-to-br from-sky-50 via-white to-sky-100 px-4 py-5 select-none ${className}`} aria-hidden="true">
-      <span className="rounded-full border border-sky-200 bg-white/90 px-2.5 py-0.5 font-mono text-[11px] font-semibold text-sky-800 shadow-2xs">{meta.badge}</span>
-      <div className="mt-3 flex h-20 w-20 items-center justify-center rounded-2xl border border-sky-200/80 bg-white shadow-xs">
-        <svg viewBox="0 0 64 64" className="h-12 w-12 text-sky-700" fill="none">
-          <path d="M32 8C32 8 14 28.5 14 40.5C14 50.44 22.06 58.5 32 58.5C41.94 58.5 50 50.44 50 40.5C50 28.5 32 8 32 8Z" fill="currentColor" fillOpacity="0.14" stroke="currentColor" strokeWidth="2.5" />
-          <path d="M23 41.5C23 46.47 27.03 50.5 32 50.5" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" />
-        </svg>
-      </div>
-      <div className="mt-3 text-center">
-        <div className="font-display text-sm font-extrabold tracking-tight text-slate-900">{meta.label}</div>
-        <div className="mt-0.5 text-xs font-medium text-sky-800">{meta.sub}</div>
-      </div>
+    <div className={`relative flex items-center justify-center overflow-hidden bg-slate-100 select-none ${className}`} aria-hidden="true">
+      {!imgError ? (
+        <img src={cfg.src} alt={cfg.label} onError={() => setImgError(true)} className="h-full w-full object-cover object-center" />
+      ) : (
+        <div className="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-sky-50 via-white to-sky-100 px-4 py-6 text-center">
+          <span className="font-display text-base font-extrabold text-sky-900">{cfg.label}</span>
+          <span className="mt-1 text-xs font-medium text-sky-700">{cfg.sub}</span>
+        </div>
+      )}
     </div>
   );
 };
